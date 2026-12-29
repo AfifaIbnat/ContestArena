@@ -1,0 +1,413 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f7f7;
+    color: #111;
+}
+
+a {
+    text-decoration: none;
+}
+
+.sidebar {
+    width: 255px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: #fff;
+    border-right: 1px solid #e5e5e5;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #000;
+    letter-spacing: -1px;
+    margin-bottom: 40px;
+}
+
+.logo span {
+    color: #888;
+}
+
+.sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 10px;
+    background: #f7f7f7;
+    border: 1px solid #eee;
+    border-radius: 7px;
+    margin-bottom: 35px;
+}
+
+.profile-avatar,
+.small-avatar {
+    width: 40px;
+    height: 40px;
+    background: #111;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.sidebar-profile h3 {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.sidebar-profile p {
+    font-size: 11px;
+    color: #888;
+}
+
+.menu-title {
+    color: #999;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin: 10px 0 15px;
+    padding-left: 10px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 12px;
+    color: #666;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-item span {
+    font-size: 19px;
+    width: 22px;
+    text-align: center;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: #111;
+    color: #fff;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.main-content {
+    margin-left: 255px;
+    min-height: 100vh;
+}
+
+.topbar {
+    height: 85px;
+    background: #fff;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 0 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.topbar-left h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.topbar-left p {
+    font-size: 12px;
+    color: #888;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.top-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.small-avatar {
+    width: 35px;
+    height: 35px;
+    font-size: 15px;
+}
+
+.practice-section {
+    padding: 40px 45px;
+    max-width: 1600px;
+    margin: auto;
+}
+
+.page-heading {
+    margin-bottom: 35px;
+}
+
+.welcome-tag {
+    font-size: 11px;
+    color: #888;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.page-heading h1 {
+    font-size: 35px;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.page-heading h1 span {
+    color: #888;
+}
+
+.page-heading p:last-child {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.6;
+}
+
+.problem-container {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 7px;
+    padding: 28px;
+}
+
+.problem-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.problem-heading h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.problem-heading p {
+    font-size: 12px;
+    color: #999;
+}
+
+.total-badge {
+    background: #f1f1f1;
+    color: #333;
+    padding: 8px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 48px;
+    padding: 0 15px;
+    border: 1px solid #e5e5e5;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.search-box span {
+    font-size: 24px;
+    color: #888;
+}
+
+.search-box input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    background: transparent;
+}
+
+.problem-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 21px 15px;
+    border-bottom: 1px solid #eee;
+    transition: 0.2s;
+}
+
+.problem-item:last-child {
+    border-bottom: none;
+}
+
+.problem-item:hover {
+    background: #fafafa;
+}
+
+.problem-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.problem-info h4 {
+    font-size: 13px;
+    margin-bottom: 7px;
+    color: #111;
+}
+
+.problem-info p {
+    font-size: 11px;
+    color: #999;
+}
+
+.difficulty {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.easy {
+    background: #e8e8e8;
+    color: #222;
+}
+
+.medium {
+    background: #d5d5d5;
+    color: #222;
+}
+
+.hard {
+    background: #222;
+    color: #fff;
+}
+
+.solve-btn {
+    background: #111;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.solve-btn:hover {
+    background: #444;
+}
+
+.dashboard-footer {
+    background: #fff;
+    border-top: 1px solid #e5e5e5;
+    padding: 25px 45px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #999;
+}
+
+@media (max-width: 1200px) {
+    .practice-section {
+        padding: 35px 25px;
+    }
+
+    .topbar {
+        padding: 0 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .topbar {
+        padding: 0 15px;
+        height: 75px;
+    }
+
+    .topbar-left h2 {
+        font-size: 15px;
+    }
+
+    .top-profile span {
+        display: none;
+    }
+
+    .practice-section {
+        padding: 25px 15px;
+    }
+
+    .page-heading h1 {
+        font-size: 29px;
+    }
+
+    .problem-container {
+        padding: 18px;
+    }
+
+    .problem-item {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .problem-info {
+        flex-basis: 100%;
+    }
+
+    .problem-info h4 {
+        line-height: 1.5;
+    }
+
+    .dashboard-footer {
+        padding: 20px 15px;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
